@@ -1,0 +1,9 @@
+﻿CREATE TABLE [dbo].[Orders]
+(
+    OrderId INT IDENTITY(1,1) PRIMARY KEY,
+    UserName NVARCHAR(50) NOT NULL,
+    GameId NVARCHAR (20) NOT NULL,
+    GameName VARCHAR(50) NOT NULL,
+    ProductName NVARCHAR(50) NOT NULL,
+    Price DECIMAL(10,2) NOT NULL
+);

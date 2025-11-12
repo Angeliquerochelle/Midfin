@@ -1,0 +1,402 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyyoutubeviewer\\commands\\addyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|solutionrelative:bendoyyoutubeviewer\\commands\\addyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\belle_uiwpf\\belle_uiwpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|solutionrelative:belle_uiwpf\\belle_uiwpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyyoutubeviewer\\hostbuilders\\adddbcontexthostbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|solutionrelative:bendoyyoutubeviewer\\hostbuilders\\adddbcontexthostbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyyoutubeviewer\\bendoyyoutubeviewer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|solutionrelative:bendoyyoutubeviewer\\bendoyyoutubeviewer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ANGELIQUE ROCHELLE\\AppData\\Local\\Temp\\lnvbxlkp..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\belle_uiwpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|solutionrelative:belle_uiwpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\belle_uiwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|solutionrelative:belle_uiwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\belle_uiwpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|solutionrelative:belle_uiwpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\belle_uiwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|solutionrelative:belle_uiwpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\belle_uiwpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9815E71E-B7ED-4976-8F99-58FA42EDC85F}|Belle_uiWPF\\Belle_uiWPF.csproj|solutionrelative:belle_uiwpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyframework\\youtubeviewersdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|solutionrelative:bendoyframework\\youtubeviewersdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyframework\\youtubeviewersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|solutionrelative:bendoyframework\\youtubeviewersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyyoutubeviewer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|solutionrelative:bendoyyoutubeviewer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyframework\\commands\\updateyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|solutionrelative:bendoyframework\\commands\\updateyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6ACBF12-2A1D-4873-BEF8-4F587A8AB3BD}|BendoyDomain\\BendoyDomain.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoydomain\\commands\\icreateyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6ACBF12-2A1D-4873-BEF8-4F587A8AB3BD}|BendoyDomain\\BendoyDomain.csproj|solutionrelative:bendoydomain\\commands\\icreateyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyframework\\commands\\createyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|solutionrelative:bendoyframework\\commands\\createyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6ACBF12-2A1D-4873-BEF8-4F587A8AB3BD}|BendoyDomain\\BendoyDomain.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoydomain\\commands\\iupdateyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6ACBF12-2A1D-4873-BEF8-4F587A8AB3BD}|BendoyDomain\\BendoyDomain.csproj|solutionrelative:bendoydomain\\commands\\iupdateyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6ACBF12-2A1D-4873-BEF8-4F587A8AB3BD}|BendoyDomain\\BendoyDomain.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoydomain\\commands\\ideleteyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6ACBF12-2A1D-4873-BEF8-4F587A8AB3BD}|BendoyDomain\\BendoyDomain.csproj|solutionrelative:bendoydomain\\commands\\ideleteyoutubeviewercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyyoutubeviewer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|solutionrelative:bendoyyoutubeviewer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyyoutubeviewer\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636A9D8D-AD0F-4F4A-93D2-BB3B8D80F11F}|BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj|solutionrelative:bendoyyoutubeviewer\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21E72FEC-E069-4CA9-849B-AF182CCEFE1A}|BelleOnlineShop\\BelleOnlineShop.sqlproj|C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\UpdateOrder.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{21E72FEC-E069-4CA9-849B-AF182CCEFE1A}|BelleOnlineShop\\BelleOnlineShop.sqlproj|solutionrelative:BelleOnlineShop\\StoredProcedures\\UpdateOrder.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21E72FEC-E069-4CA9-849B-AF182CCEFE1A}|BelleOnlineShop\\BelleOnlineShop.sqlproj|C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\CreateOrder.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{21E72FEC-E069-4CA9-849B-AF182CCEFE1A}|BelleOnlineShop\\BelleOnlineShop.sqlproj|solutionrelative:BelleOnlineShop\\StoredProcedures\\CreateOrder.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21E72FEC-E069-4CA9-849B-AF182CCEFE1A}|BelleOnlineShop\\BelleOnlineShop.sqlproj|C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\GetOrderByUserId.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{21E72FEC-E069-4CA9-849B-AF182CCEFE1A}|BelleOnlineShop\\BelleOnlineShop.sqlproj|solutionrelative:BelleOnlineShop\\StoredProcedures\\GetOrderByUserId.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|c:\\users\\angelique rochelle\\desktop\\third\\midfinal\\bendoyiptsolution\\bendoyframework\\migrations\\20251105050154_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFAAAD9-C4F4-46F9-B1B6-92D1EEE7E7BE}|BendoyFrameWork\\BendoyFrameWork.csproj|solutionrelative:bendoyframework\\migrations\\20251105050154_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddYouTubeViewerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\Commands\\AddYouTubeViewerCommand.cs",
+              "RelativeDocumentMoniker": "BendoyYouTubeViewer\\Commands\\AddYouTubeViewerCommand.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\Commands\\AddYouTubeViewerCommand.cs",
+              "RelativeToolTip": "BendoyYouTubeViewer\\Commands\\AddYouTubeViewerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:17:36.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddDbContextHostBuilderExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\HostBuilders\\AddDbContextHostBuilderExtensions.cs",
+              "RelativeDocumentMoniker": "BendoyYouTubeViewer\\HostBuilders\\AddDbContextHostBuilderExtensions.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\HostBuilders\\AddDbContextHostBuilderExtensions.cs",
+              "RelativeToolTip": "BendoyYouTubeViewer\\HostBuilders\\AddDbContextHostBuilderExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T11:14:43.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "lnvbxlkp..sql",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\AppData\\Local\\Temp\\lnvbxlkp..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\lnvbxlkp..sql",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\AppData\\Local\\Temp\\lnvbxlkp..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\lnvbxlkp..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-05T18:50:38.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Belle_uiWPF\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\App.xaml.cs",
+              "RelativeToolTip": "Belle_uiWPF\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:18:17.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Belle_uiWPF.csproj",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\Belle_uiWPF.csproj",
+              "RelativeDocumentMoniker": "Belle_uiWPF\\Belle_uiWPF.csproj",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\Belle_uiWPF.csproj",
+              "RelativeToolTip": "Belle_uiWPF\\Belle_uiWPF.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T05:18:06.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Belle_uiWPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\MainWindow.xaml",
+              "RelativeToolTip": "Belle_uiWPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T05:17:31.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Belle_uiWPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Belle_uiWPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:17:31.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251105050154_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\Migrations\\20251105050154_Initial.cs",
+              "RelativeDocumentMoniker": "BendoyFrameWork\\Migrations\\20251105050154_Initial.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\Migrations\\20251105050154_Initial.cs",
+              "RelativeToolTip": "BendoyFrameWork\\Migrations\\20251105050154_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:01:54.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BendoyYouTubeViewer.csproj",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj",
+              "RelativeDocumentMoniker": "BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj",
+              "RelativeToolTip": "BendoyYouTubeViewer\\BendoyYouTubeViewer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T04:34:26.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Belle_uiWPF\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\AssemblyInfo.cs",
+              "RelativeToolTip": "Belle_uiWPF\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:18:08.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\App.xaml",
+              "RelativeDocumentMoniker": "Belle_uiWPF\\App.xaml",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\Belle_uiWPF\\App.xaml",
+              "RelativeToolTip": "Belle_uiWPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T05:18:13.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "YouTubeViewersDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\YouTubeViewersDbContext.cs",
+              "RelativeDocumentMoniker": "BendoyFrameWork\\YouTubeViewersDbContext.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\YouTubeViewersDbContext.cs",
+              "RelativeToolTip": "BendoyFrameWork\\YouTubeViewersDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:51:10.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\appsettings.json",
+              "RelativeDocumentMoniker": "BendoyYouTubeViewer\\appsettings.json",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\appsettings.json",
+              "RelativeToolTip": "BendoyYouTubeViewer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T04:39:52.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "YouTubeViewersDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\YouTubeViewersDbContextFactory.cs",
+              "RelativeDocumentMoniker": "BendoyFrameWork\\YouTubeViewersDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\YouTubeViewersDbContextFactory.cs",
+              "RelativeToolTip": "BendoyFrameWork\\YouTubeViewersDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:29:45.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateYouTubeViewerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\Commands\\UpdateYouTubeViewerCommand.cs",
+              "RelativeDocumentMoniker": "BendoyFrameWork\\Commands\\UpdateYouTubeViewerCommand.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\Commands\\UpdateYouTubeViewerCommand.cs",
+              "RelativeToolTip": "BendoyFrameWork\\Commands\\UpdateYouTubeViewerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:29:42.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateYouTubeViewerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\Commands\\CreateYouTubeViewerCommand.cs",
+              "RelativeDocumentMoniker": "BendoyFrameWork\\Commands\\CreateYouTubeViewerCommand.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyFrameWork\\Commands\\CreateYouTubeViewerCommand.cs",
+              "RelativeToolTip": "BendoyFrameWork\\Commands\\CreateYouTubeViewerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:29:01.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IUpdateYouTubeViewerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyDomain\\Commands\\IUpdateYouTubeViewerCommand.cs",
+              "RelativeDocumentMoniker": "BendoyDomain\\Commands\\IUpdateYouTubeViewerCommand.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyDomain\\Commands\\IUpdateYouTubeViewerCommand.cs",
+              "RelativeToolTip": "BendoyDomain\\Commands\\IUpdateYouTubeViewerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:28:53.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IDeleteYouTubeViewerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyDomain\\Commands\\IDeleteYouTubeViewerCommand.cs",
+              "RelativeDocumentMoniker": "BendoyDomain\\Commands\\IDeleteYouTubeViewerCommand.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyDomain\\Commands\\IDeleteYouTubeViewerCommand.cs",
+              "RelativeToolTip": "BendoyDomain\\Commands\\IDeleteYouTubeViewerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:28:50.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICreateYouTubeViewerCommand.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyDomain\\Commands\\ICreateYouTubeViewerCommand.cs",
+              "RelativeDocumentMoniker": "BendoyDomain\\Commands\\ICreateYouTubeViewerCommand.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyDomain\\Commands\\ICreateYouTubeViewerCommand.cs",
+              "RelativeToolTip": "BendoyDomain\\Commands\\ICreateYouTubeViewerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:27:40.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "BendoyYouTubeViewer\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\MainWindow.xaml",
+              "RelativeToolTip": "BendoyYouTubeViewer\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T04:23:15.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "BendoyYouTubeViewer\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BendoyYouTubeViewer\\MainWindow.xaml.cs",
+              "RelativeToolTip": "BendoyYouTubeViewer\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T04:23:15.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UpdateOrder.sql",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\UpdateOrder.sql",
+              "RelativeDocumentMoniker": "BelleOnlineShop\\StoredProcedures\\UpdateOrder.sql",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\UpdateOrder.sql\r\n(localdb)\\ProjectModels.BelleOnlineShop\r\n(ELLE\\ANGELIQUE ROCHELLE)",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-10T12:51:40.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetOrderByUserId.sql",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\GetOrderByUserId.sql",
+              "RelativeDocumentMoniker": "BelleOnlineShop\\StoredProcedures\\GetOrderByUserId.sql",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\GetOrderByUserId.sql\r\n(localdb)\\ProjectModels.BelleOnlineShop\r\n(ELLE\\ANGELIQUE ROCHELLE)",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-10T12:51:38.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateOrder.sql",
+              "DocumentMoniker": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\CreateOrder.sql",
+              "RelativeDocumentMoniker": "BelleOnlineShop\\StoredProcedures\\CreateOrder.sql",
+              "ToolTip": "C:\\Users\\ANGELIQUE ROCHELLE\\Desktop\\THIRD\\Midfinal\\BendoyIPTSolution\\BelleOnlineShop\\StoredProcedures\\CreateOrder.sql\r\n(localdb)\\ProjectModels.BelleOnlineShop\r\n(ELLE\\ANGELIQUE ROCHELLE)",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-10T12:51:23.128Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿CREATE PROCEDURE [dbo].[GetOrder]
+AS
+BEGIN
+	SELECT * FROM Orders;
+END
+GO
